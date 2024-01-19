@@ -1,5 +1,7 @@
 # Ignored Issues
 
+
+### Editor Settings Retrieval Error
 Currently there is an error which occurs when building, as described in [Issue 5](https://github.com/QuakeEye/godot-mono-build-action/issues/5).
 ```sh
 ERROR: Condition "!EditorSettings::get_singleton() || !EditorSettings::get_singleton()->has_setting(p_setting)" is true. Returning: Variant()
